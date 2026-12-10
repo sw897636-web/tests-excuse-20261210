@@ -1,1 +1,1 @@
-I ran them — in my head, where I'm the author, the runner, and the QA team. Verdict: flawless, obviously.
+I ran them — in my head. The suite passed. I am the suite.
